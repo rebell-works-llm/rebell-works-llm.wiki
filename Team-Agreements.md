@@ -20,6 +20,8 @@
 
 ## Team Communication
 
+Discord, Mail, Whatsapp en Face-to-Face
+
 ## Git Workflow
 
 ## Code Style
